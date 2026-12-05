@@ -121,3 +121,5 @@ I don't just write code — **I craft calm, precise mobile experiences** built o
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:2DD4BF&height=110&section=footer" alt="Footer Banner" />
 
 </div>
+
+<!-- profile-sync -->
