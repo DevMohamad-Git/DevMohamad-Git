@@ -1,125 +1,93 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:2DD4BF&height=200&section=header&text=Mohamad%20Nikandam&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=32&desc=Mobile%20Developer%20%7C%20Flutter%20Specialist&descSize=20&descAlignY=56&descColor=E2E8F0" alt="Mohamad Nikandam Banner" />
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8585,50:4ECDC4,100:45B7D1&height=205&section=header&text=Mohamad%20Nikandam&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=32&desc=Mobile%20Developer%20%7C%20Flutter%20Specialist&descSize=19&descAlignY=56&descColor=FFFFFF" alt="Mohamad Nikandam — Mobile Developer | Flutter Specialist" />
 </div>
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/📱_Mobile_Developer-0F172A?style=for-the-badge&labelColor=0F172A" alt="Mobile Developer" />
-<img src="https://img.shields.io/badge/🎯_Flutter_Specialist-0284C7?style=for-the-badge&labelColor=0284C7" alt="Flutter Specialist" />
-<img src="https://img.shields.io/badge/⚡_Clean_Code_Advocate-0D9488?style=for-the-badge&labelColor=0D9488" alt="Clean Code Advocate" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=DevMohamad-Git&label=Visitors&color=0284C7&style=for-the-badge" alt="Profile Views" />
-
+  <img src="https://img.shields.io/badge/MOBILE_DEVELOPER-FF8585?style=for-the-badge" alt="Mobile Developer" />
+  <img src="https://img.shields.io/badge/FLUTTER_SPECIALIST-4ECDC4?style=for-the-badge" alt="Flutter Specialist" />
+  <img src="https://img.shields.io/badge/CLEAN_CODE_ADVOCATE-45B7D1?style=for-the-badge" alt="Clean Code Advocate" />
 </div>
 
-<br/>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=95&lines=Turning+ideas+into+pixel-perfect+mobile+experiences;Where+clean+UI+architecture+meets+minimal+code;Calm+energy+%E2%80%A2+Precise+mindset+%E2%80%A2+Minimal+vibes" alt="Typing SVG" />
-
-</div>
-
-<br/>
+<p align="center"><strong>Thoughtful Code. Meaningful Experiences.</strong></p>
 
 ---
-
-<br/>
 
 ## The Developer Behind the Code
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding Animation" />
+<img align="right" width="270" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="A mobile app interface surrounded by software architecture layers" />
 
-I don't just write code — **I craft calm, precise mobile experiences** built on clean UI architecture and thoughtful design.
+I build more than software — I create thoughtful digital experiences where clarity, precision, and simplicity come together.
 
-**My Philosophy:**
-> *"Calm energy • Precise mindset • Minimal vibes"*
+From crafting intuitive mobile interfaces to designing reliable architectures, I care about the details that make technology feel seamless, maintainable, and meaningful.
 
-**What defines my work:**
+### 🔮 My Vibe
 
-- 📱 **Mobile-first builder** — Crafting smooth apps with Flutter & Dart
-- 🏗️ **UI Architecture enthusiast** — Clean structure and maintainable code
-- 🌐 **Web & PWA explorer** — Building responsive interfaces with TypeScript, HTML & CSS
-- 🗄️ **Structured thinker** — Computer Science fundamentals & PostgreSQL
-- 🚀 **Always improving** — Refining every detail, one commit at a time
+**Calm execution · Clear thinking · Thoughtful details**
 
-<br clear="both"/>
+### 🏆 What I Work With
 
-<br/>
+- 📱 **Flutter & Dart** — Building modern, cross-platform mobile applications with a focus on performance and user experience.
+- 🎨 **UI Architecture** — Creating clean layouts, reusable components, and scalable design structures.
+- 🌐 **Modern Web & PWA** — Developing responsive web experiences with TypeScript, HTML, CSS, and offline-first applications powered by IndexedDB.
+- 🗄️ **Database Engineering** — Designing relational data models and working with PostgreSQL and PL/pgSQL.
+- 🧠 **Computer Science** — Exploring algorithms, layered architecture, problem-solving, and logic programming with SWI-Prolog.
+- 🚀 **Continuous Growth** — Learning, experimenting, and refining my engineering skills with every project and every commit.
+
+**Thoughtful by design. Precise by nature. Always building.**
+
+<br clear="both" />
+
+## Technologies
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="145">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="44" height="44" alt="Flutter" />
+        <br /><strong>Flutter</strong><br />
+        <img src="https://img.shields.io/badge/Specialist-4ECDC4?style=flat-square" alt="Specialist" />
+      </td>
+      <td align="center" width="145">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="44" height="44" alt="Dart" />
+        <br /><strong>Dart</strong><br />
+        <img src="https://img.shields.io/badge/Skilled-45B7D1?style=flat-square" alt="Skilled" />
+      </td>
+      <td align="center" width="145">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript" />
+        <br /><strong>TypeScript</strong><br />
+        <img src="https://img.shields.io/badge/Skilled-45B7D1?style=flat-square" alt="Skilled" />
+      </td>
+      <td align="center" width="145">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="34" height="40" alt="HTML5" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="34" height="40" alt="CSS3" />
+        <br /><strong>HTML &amp; CSS</strong><br />
+        <img src="https://img.shields.io/badge/Skilled-45B7D1?style=flat-square" alt="Skilled" />
+      </td>
+      <td align="center" width="145">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="44" height="44" alt="Kotlin" />
+        <br /><strong>Kotlin</strong><br />
+        <img src="https://img.shields.io/badge/Learning-F4C95D?style=flat-square" alt="Learning" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+## Practices & Tools
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Clean_Architecture-FF8585?style=for-the-badge" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/BLoC_Pattern-4ECDC4?style=for-the-badge" alt="BLoC Pattern" />
+  <img src="https://img.shields.io/badge/Riverpod-45B7D1?style=for-the-badge" alt="Riverpod" />
+  <img src="https://img.shields.io/badge/SOLID_Principles-F5B66A?style=for-the-badge" alt="SOLID Principles" />
+  <img src="https://img.shields.io/badge/Scrum_%26_Agile-A78BFA?style=for-the-badge" alt="Scrum and Agile" />
+  <img src="https://img.shields.io/badge/Jira-2684FF?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
+</div>
 
 ---
 
-<br/>
-
-## Tech Stack
-
 <div align="center">
-
-<table>
-<tr>
-<td align="center" width="120" height="95">
-<img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" width="44" height="44" alt="Flutter"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Flutter-Specialist-02569B?style=flat-square&labelColor=0F172A&color=02569B" alt="Flutter Specialist"/>
-</td>
-<td align="center" width="120" height="95">
-<img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" width="44" height="44" alt="Dart"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Dart-Skilled-0175C2?style=flat-square&labelColor=0F172A&color=0175C2" alt="Dart Skilled"/>
-</td>
-<td align="center" width="120" height="95">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/TypeScript-Skilled-3178C6?style=flat-square&labelColor=0F172A&color=3178C6" alt="TypeScript Skilled"/>
-</td>
-<td align="center" width="120" height="95">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="44" height="44" alt="HTML & CSS"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/HTML_%26_CSS-Skilled-E34F26?style=flat-square&labelColor=0F172A&color=E34F26" alt="HTML & CSS Skilled"/>
-</td>
-<td align="center" width="120" height="95">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" width="44" height="44" alt="Kotlin"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/Kotlin-Learning-7F52FF?style=flat-square&labelColor=0F172A&color=7F52FF" alt="Kotlin Learning"/>
-</td>
-</tr>
-</table>
-
+  <h2>Thoughtful Code. Meaningful Experiences.</h2>
+  <sub>MOHAMAD NIKANDAM · MOBILE DEVELOPER</sub>
+  <br /><br />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8585,50:4ECDC4,100:45B7D1&height=115&section=footer" alt="Colorful wave footer" />
 </div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Clean_Code-0F172A?style=for-the-badge" alt="Clean Code"/>
-<img src="https://img.shields.io/badge/UI_Architecture-0284C7?style=for-the-badge" alt="UI Architecture"/>
-<img src="https://img.shields.io/badge/Clean_Architecture-0D9488?style=for-the-badge" alt="Clean Architecture"/>
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/📱_Mobile_Developer_|_Flutter_Specialist-0F172A?style=for-the-badge&labelColor=0F172A" alt="Mobile Developer | Flutter Specialist"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=4000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=520&height=40&lines=Calm+energy+%E2%80%A2+Precise+mindset+%E2%80%A2+Minimal+vibes" alt="Footer Typing SVG" />
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:2DD4BF&height=110&section=footer" alt="Footer Banner" />
-
-</div>
-
-<!-- profile-sync -->
