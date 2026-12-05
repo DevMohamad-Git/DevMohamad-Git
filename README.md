@@ -37,26 +37,21 @@
 
 ## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30" alt="Developer Icon" /> &nbsp; The Developer Behind the Code
 
-<img align="right" width="300" src="./assets/profile-animation.gif" alt="Flutter App & Software Architecture Animation" />
+<!-- Tip: If you upload your Flutter animation (profile-animation.gif) to this repo, replace the src below with "./profile-animation.gif" -->
+<img align="right" width="280" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding Animation" />
 
-I build more than software — I create thoughtful digital experiences where clarity, precision, and simplicity come together.
+I don't just write code — **I craft calm, precise mobile experiences** built on clean UI architecture and thoughtful design.
 
-From crafting intuitive mobile interfaces to designing reliable architectures, I care about the details that make technology feel seamless, maintainable, and meaningful.
+**My Philosophy:**
+> *"Calm energy • Precise mindset • Minimal vibes"*
 
-### 🔮 My Vibe
+**What defines my work:**
 
-**Calm execution · Clear thinking · Thoughtful details**
-
-### 🏆 What I Work With
-
-- 📱 **Flutter & Dart** — Building modern, cross-platform mobile applications with a focus on performance and user experience.
-- 🎨 **UI Architecture** — Creating clean layouts, reusable components, and scalable design structures.
-- 🌐 **Modern Web & PWA** — Developing responsive web experiences with TypeScript, HTML, CSS, and offline-first applications powered by IndexedDB.
-- 🗄️ **Database Engineering** — Designing relational data models and working with PostgreSQL and PL/pgSQL.
-- 🧠 **Computer Science** — Exploring algorithms, layered architecture, problem-solving, and logic programming with SWI-Prolog.
-- 🚀 **Continuous Growth** — Learning, experimenting, and refining my engineering skills with every project and every commit.
-
-**Thoughtful by design. Precise by nature. Always building.**
+- 📱 **Mobile-first builder** — Crafting smooth apps with Flutter & Dart
+- 🏗️ **UI Architecture enthusiast** — Clean structure and maintainable code
+- 🌐 **Web & PWA explorer** — Building responsive interfaces with TypeScript, HTML & CSS
+- 🗄️ **Structured thinker** — Computer Science fundamentals & PostgreSQL
+- 🚀 **Always improving** — Refining every detail, one commit at a time
 
 <br clear="both"/>
 
